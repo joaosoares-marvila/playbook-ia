@@ -1,0 +1,11 @@
+{
+  "name": "dev-python-rpa",
+  "displayName": "Dev Python RPA",
+  "version": "1.2.0",
+  "description": "Conjunto de práticas e skills locais para criação e evolução de testes unitários, validações de qualidade e segurança (antecipando SonarQube e Veracode SAST/SCA) em projetos Python RPA e estruturação lógica de commits Git.",
+  "suggestedPrompts": [
+    "Configure pytest, cobertura XML e crie testes unitários em ondas neste projeto Python RPA",
+    "Execute a validação local de qualidade e segurança (ruff S/C90, cobertura, pip-audit e empacotamento)",
+    "Analise o diff atual do repositório e estruture commits lógicos com comandos git prontos"
+  ]
+}
