@@ -1,0 +1,11 @@
+{
+  "name": "analista-de-processos",
+  "displayName": "Analista de Processos",
+  "version": "1.0.0",
+  "description": "Conjunto de skills e práticas para análise, revisão e refinamento de mapeamentos de processos de negócio, avaliando completude útil e aderência para automação RPA.",
+  "suggestedPrompts": [
+    "Revise este mapeamento de processo de negócio e identifique pontos de atenção",
+    "Calcule a completude do mapeamento de processo e liste perguntas para validação",
+    "Avalie se este processo de negócio faz sentido para automação RPA ou solução na origem"
+  ]
+}
